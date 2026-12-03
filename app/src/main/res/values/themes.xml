@@ -1,0 +1,5 @@
+<resources>
+    <style name="Base.Theme.TodoLab3" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.TodoLab3" parent="Base.Theme.TodoLab3" />
+</resources>

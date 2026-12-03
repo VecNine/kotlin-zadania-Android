@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Todos Lab 3</string>
+    <string name="btn_refresh">Odśwież</string>
+    <string name="btn_sync">Synchronizuj</string>
+    <string name="empty_list_message">Brak zapisanych zadań.\nKliknij „Odśwież” lub „Synchronizuj” przy włączonej sieci.</string>
+    <string name="status_prefix">WorkManager: %1$s</string>
+</resources>
